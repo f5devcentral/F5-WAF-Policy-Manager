@@ -1,4 +1,4 @@
-# F5 WAF for NGINX — Policy & Logging Profile Manager
+# F5 WAF for NGINX Policy Manager
 
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.14-3776AB?logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
@@ -10,6 +10,10 @@
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-Helm%20Chart-326CE5?logo=kubernetes&logoColor=white)](helm/f5-waf-policy-manager)
 
 A modern, declarative DevSecOps web interface and REST management engine for **F5 WAF for NGINX** security policies, logging profiles, user-defined custom signatures (Snort syntax), and **WAF Violation Log Analysis & Policy Fine-Tuning** across both **ClickHouse (NGINX Instance Manager)** and **NGINX One Console**.
+
+<p align="center">
+  <img src="docs/architecture.png" alt="F5 WAF for NGINX Policy Manager Architecture" width="100%">
+</p>
 
 Backed by a high-performance **Redis** key-value store with automatic in-memory fallback, an integrated **F5 WAF Compiler (`apcompile`)** service to validate and test binary policy bundle compilation, and direct integration with **NGINX Instance Manager (NIM) ClickHouse** security event tables or **NGINX One Console REST API (`listSecurityEvents` & `getSecurityEvent`)** to correlate violations by `support_id` and tighten or relax `signature_id` rules in WAF policies.
 
